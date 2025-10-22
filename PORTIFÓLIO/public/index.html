@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="./style.css">
+    <title>Gustavo Henrique Andrade</title>
+</head>
+
+<body>
+    <header>
+        <a href="#" class="logo">Gustavo Henrique Andrade Rocha</a>
+        <nav>
+            <a href="#" class="active">Home</a>
+            <a href="#skills-section" class="">Skills</a>
+            <a href="#project-section" class="">Projetos</a>
+            <a href="#educacao">Educação</a>
+        </nav>
+    </header>
+    <section class="home">
+        <div class="home-img">
+            <img src="./foto-de-usuario.jpeg" alt="foto de usuário" class="foto-de-usuario">
+        </div>
+        <div class="home-content">
+            <h1>Olá, sou o Gustavo Henrique Andrade</h1>
+            <h3 class="typing-text">Eu sou um,</h3>
+            <p class="text-content">Estudante de Análise e Desenvolvimento de Sistemas (ADS), com 18 anos e 1 ano
+                de formação acadêmica, buscando a primeira oportunidade profissional para aplicar e expandir meus
+                conhecimentos.
+                Meu foco de estudo concentra-se no Desenvolvimento Backend e na construção de sistemas robustos.
+                Possuo domínio em Lógica de Programação e JavaScript (ES6+), com experiência prática em ambientes
+                Node.js e Express.js
+                para a criação de APIs. Tenho boas noções de armazenamento de dados com PostgreSQL, incluindo modelagens
+                relacionais básicas e consultas.
+                Complemento meu stack com HTML, CSS, gerenciamento de código via Git/GitHub e noções de comunicação em
+                tempo real com Socket.io.
+                Sou proativo, dedicado à constante melhoria e com boas noções em documentação e arquitetura de software.
+            </p>
+            <div class="social-icons">
+                <a href="https://www.linkedin.com/in/gustavo-henrique-andrade-71384a253/" target="_blank"><i
+                        class="fa-brands fa-linkedin"></i></a>
+                <a href="https://github.com/GustavoHAR" target="_blank"><i class="fa-brands fa-github"></i></a>
+                <a href="https://www.instagram.com/gstv_dwec/" target="_blank"><i
+                        class="fa-brands fa-instagram"></i></a>
+            </div>
+            <a href="mailto:andradegustavo048@gmail.com" target="_blank" class="btn">Contate-me</a>
+            <a href="./Currículo Gustavo.pdf" class="btn2" download target="_blank">Baixe aqui meu Currículo</a>
+        </div>
+    </section>
+
+    <section id="skills-section">
+        <h1 class="skills-title">Skills & Soft Skills</h1>
+        <div class="cards-skills">
+            <br><br><br><br>
+            <div class="card-skill">
+                <h2 class="card-title">JavaScript</h2>
+                <p class="skills-text">Fundamentos, lógica de programação, aplicações back-end simples.</p>
+            </div>
+
+            <div class="card-skill">
+                <h2 class="card-title">PostgreSQL</h2>
+                <p class="skills-text">Modelagem relacional básica e consultas.</p>
+            </div>
+
+            <div class="card-skill">
+                <h2 class="card-title">HTML/CSS</h2>
+                <p class="skills-text">Interfaces responsivas e marcação semântica de conteúdo.</p>
+            </div>
+
+            <div class="card-skill">
+                <h2 class="card-title">GitHub e GitLab</h2>
+                <p class="skills-text">Domínio de controle de versão (Git) e uso de GitHub/GitLab.</p>
+            </div>
+
+            <div class="card-skill">
+                <h2 class="card-title">Node.js</h2>
+                <p class="skills-text">APIs RESTful com Express.js e serviços em tempo real (Socket.io).</p>
+            </div>
+
+            <div class="card-skill">
+                <h2 class="card-title">Inglês</h2>
+                <p class="skills-text">Forte aptidão na leitura (textos e mídias) e habilidade de conversação clara.</p>
+            </div>
+
+            <div class="card-skill">
+                <h2 class="card-title">Arquitetura de Software</h2>
+                <p class="skills-text">Noções de Arquitetura de Software em Camadas e modelagem de processos (BPMN e
+                    Casos de Uso).</p>
+            </div>
+
+            <div class="card-skill">
+                <h2 class="card-title">Vontade de Aprender!</h2>
+                <p class="skills-text">Proativo, focado em aprendizado contínuo e rápido domínio de novas tecnologias.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="project-section">
+        <h1 class="project-title">Projetos</h1>
+        <div class="project-cards">
+            <div class="project-card">
+                <h3>Só Patinhas de Rua - Landing Page/Sistema de Gerenciamento em Desenvolvimento</h3>
+                <p>Projeto voluntário para a Associação Só Patinhas de Rua, para organização e gestão de animais
+                    resgatados.</p>
+                <ul>
+                    <li>- Objetivo: auxiliar nos cadastros e consultas de animais (gatos e cachorros).</li>
+                    <li>- Tecnologias: Java(Backend), PostgreSQL(banco de dados), Git.</li>
+                    <li>- Status: Em desenvolvimento / manutenção.</li>
+                </ul>
+                <a class="repository-btn" href="https://github.com/GustavoHAR/PI-Associa-o-S-Patinhas-de-Rua"
+                    aria-disabled="true" target="_blank">Ver repositório</a>
+            </div>
+
+            <div class="project-card">
+                <h3>Sistema de Cadastro de Usuários</h3>
+                <p>Sistema de gerenciamento de usuários. Permite cadastro, listagem completa, visualização de perfis e
+                    remoção segura de registros.</p>
+                <ul>
+                    <li>- Objetivo: Cadastrar, listar e remover usuários do banco de dados.</li>
+                    <li>- Tecnologias: JavaScript, Node.js, Express, Prisma (Backend), MongoDB(Banco de Dados), Github
+                        (Versionamento).</li>
+                    <li>- Status: Funcional.</li>
+                </ul>
+                <a class="repository-btn" href="https://github.com/GustavoHAR/cadastro-usuario" aria-disabled="true"
+                    target="_blank">Ver repositório</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="educacao">
+        <h1 class="educacao-title">Educação</h1>
+        <div class="card-educacao">
+            <h1>
+                <bold>Cursando: Análise e Desenvolvimento de Sistemas</bold>
+                </h2>
+                <h2><a href="https://site.fatecfranca.edu.br/" target="_blank">Faculdade de Tecnologia de Franca
+                        (FATEC)</a></h3>
+                    <div class="educacao-content">
+                        <p>Data de Início: 2025/02</p>
+                        <p>Previsão de Término: 2028/12</p>
+                    </div>
+                    <div>
+                        <img class="imagem-fatec" src="./fatecfranca.png">
+                    </div>
+        </div>
+
+    </section>
+
+</body>
+
+</html>
